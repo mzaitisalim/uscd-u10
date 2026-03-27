@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>USCD U10 - Voix du Peuple</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-dynamic">
+
+<header class="main-header">
+    <div class="logo-title">
+        <img src="logo.png" alt="Logo USCD" class="logo">
+        <div>
+            <h1>Voix du Peuple</h1>
+            <p class="subtitle">Votes des parents et supporters</p>
+        </div>
+    </div>
+    <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="effectif.html">Effectif</a>
+        <a href="homme.html">Homme de Séance</a>
+        <a href="voix.html" class="active">Voix du Peuple</a>
+        <a href="jonglage.html">Jonglages</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h2 class="section-title">Classement Voix du Peuple</h2>
+    <p class="section-subtitle">Votes du public après les matchs.</p>
+
+    <section class="table-wrapper">
+        <table id="voixTable">
+            <thead>
+                <tr>
+                    <th>Joueur</th>
+                    <th>Votes</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 14 joueurs -->
+                <tr><td>Joueur 1</td><td>0</td><td><button onclick="addPoint('voixTable',0)">+1</button></td></tr>
+                <tr><td>Joueur 2</td><td>0</td><td><button onclick="addPoint('voixTable',1)">+1</button></td></tr>
+                <tr><td>Joueur 3</td><td>0</td><td><button onclick="addPoint('voixTable',2)">+1</button></td></tr>
+                <tr><td>Joueur 4</td><td>0</td><td><button onclick="addPoint('voixTable',3)">+1</button></td></tr>
+                <tr><td>Joueur 5</td><td>0</td><td><button onclick="addPoint('voixTable',4)">+1</button></td></tr>
+                <tr><td>Joueur 6</td><td>0</td><td><button onclick="addPoint('voixTable',5)">+1</button></td></tr>
+                <tr><td>Joueur 7</td><td>0</td><td><button onclick="addPoint('voixTable',6)">+1</button></td></tr>
+                <tr><td>Joueur 8</td><td>0</td><td><button onclick="addPoint('voixTable',7)">+1</button></td></tr>
+                <tr><td>Joueur 9</td><td>0</td><td><button onclick="addPoint('voixTable',8)">+1</button></td></tr>
+                <tr><td>Joueur 10</td><td>0</td><td><button onclick="addPoint('voixTable',9)">+1</button></td></tr>
+                <tr><td>Joueur 11</td><td>0</td><td><button onclick="addPoint('voixTable',10)">+1</button></td></tr>
+                <tr><td>Joueur 12</td><td>0</td><td><button onclick="addPoint('voixTable',11)">+1</button></td></tr>
+                <tr><td>Joueur 13</td><td>0</td><td><button onclick="addPoint('voixTable',12)">+1</button></td></tr>
+                <tr><td>Joueur 14</td><td>0</td><td><button onclick="addPoint('voixTable',13)">+1</button></td></tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <p>USCD U10 - Voix du Peuple</p>
+</footer>
+
+</body>
+</html>
